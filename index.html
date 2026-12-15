@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b32">
+  <meta name="description" content="Website profil SMK Brawijaya — sekolah vokasi unggul, kreatif, dan siap kerja.">
+  <title>SMK Brawijaya | Unggul, Berkarya, Mendunia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101b32;--navy2:#182844;--gold:#d8b56d;--cream:#f7f5f0;--ink:#182238;--muted:#687386;--white:#fff;--line:rgba(255,255,255,.14);--shadow:0 24px 70px rgba(16,27,50,.14)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topline{height:5px;background:linear-gradient(90deg,#9d7840,var(--gold),#f1dfb3)}header{position:sticky;top:0;z-index:20;background:rgba(16,27,50,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);color:white}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.04em}.crest{width:43px;height:48px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:12px 12px 16px 16px;color:var(--gold);font-family:"Playfair Display";font-size:21px;font-weight:800}.brand small{display:block;color:#c2c9d5;font-size:10px;letter-spacing:.18em;font-weight:500}.links{display:flex;align-items:center;gap:27px;font-size:13px;color:#e2e7ef}.links a{transition:.2s}.links a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:5px;background:var(--gold);color:#172238;font-weight:700;font-size:13px;transition:.2s;border:1px solid var(--gold)}.nav-cta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #0002}.menu-btn{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:5px;padding:8px 11px;font-size:20px}
+    .hero{position:relative;min-height:660px;display:flex;align-items:center;color:white;overflow:hidden;background:linear-gradient(90deg,rgba(10,19,37,.96) 0%,rgba(10,19,37,.83) 48%,rgba(10,19,37,.25) 100%),url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2000&q=85") center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(transparent,var(--cream))}.hero-content{position:relative;z-index:1;padding:100px 0 145px;max-width:720px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(42px,6vw,74px)/1.08 "Playfair Display",serif;margin:22px 0;color:white;letter-spacing:-.025em}h1 span{color:var(--gold);font-style:italic}.hero p{max-width:570px;color:#d8deea;font-size:16px;margin-bottom:30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border:1px solid #ffffff88;border-radius:5px;color:white;font-size:13px;font-weight:600}.btn-outline:hover{background:#ffffff18}.hero-note{margin-top:46px;color:#c4ccda;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+    .stats-wrap{position:relative;z-index:3;margin-top:-65px}.stats{display:grid;grid-template-columns:repeat(4,1fr);background:white;border-radius:9px;box-shadow:var(--shadow);padding:27px 18px}.stat{text-align:center;border-right:1px solid #e9e8e3}.stat:last-child{border:0}.stat strong{display:block;font:700 34px "Playfair Display";color:var(--navy)}.stat span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+    section{padding:100px 0}.section-head{max-width:650px;margin-bottom:42px}.section-head.center{text-align:center;margin-left:auto;margin-right:auto}.section-head.center .eyebrow{justify-content:center}.section-head h2{font:700 clamp(32px,4vw,46px)/1.15 "Playfair Display";color:var(--navy);margin:14px 0}.section-head p{color:var(--muted);margin-bottom:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-photo{position:relative}.about-photo img{width:100%;height:460px;object-fit:cover;border-radius:8px;box-shadow:var(--shadow)}.photo-tag{position:absolute;right:-22px;bottom:28px;background:var(--navy);color:white;padding:20px 25px;border-left:3px solid var(--gold);box-shadow:var(--shadow)}.photo-tag b{font:700 24px "Playfair Display";display:block;color:var(--gold)}.about-copy h2{font:700 42px/1.15 "Playfair Display";color:var(--navy);margin:15px 0 20px}.about-copy p{color:var(--muted)}.check-list{list-style:none;padding:0;margin:25px 0}.check-list li{padding:8px 0;color:#354258;font-size:14px}.check-list li:before{content:"✦";color:#b58c47;margin-right:12px}
+    .programs{background:#eef0f2}.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.program-card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 10px 35px rgba(16,27,50,.06);transition:.25s}.program-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.program-card img{width:100%;height:190px;object-fit:cover}.program-body{padding:25px}.program-number{font:700 13px "Playfair Display";color:#b58c47;letter-spacing:.15em}.program-body h3{font:700 22px "Playfair Display";color:var(--navy);margin:8px 0}.program-body p{font-size:13px;color:var(--muted);margin-bottom:16px}.learn{font-size:12px;font-weight:700;color:#9b753c}
+    .feature-band{background:var(--navy);color:white;position:relative;overflow:hidden}.feature-band:before{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff12;border-radius:50%;right:-100px;top:-220px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}.feature-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.feature{padding:8px 8px 8px 0}.feature-icon{width:48px;height:48px;display:grid;place-items:center;border:1px solid #d8b56d88;color:var(--gold);font-size:21px;border-radius:50%;margin-bottom:20px}.feature h3{font:700 21px "Playfair Display";margin-bottom:9px}.feature p{font-size:13px;color:#bac4d4;margin:0}
+    .news-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px}.news-card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 10px 30px #101b320c}.news-card img{width:100%;height:185px;object-fit:cover}.news-card:first-child img{height:225px}.news-body{padding:22px}.date{font-size:10px;letter-spacing:.13em;color:#a17b42;text-transform:uppercase;font-weight:700}.news-body h3{font:700 20px/1.3 "Playfair Display";color:var(--navy);margin:10px 0}.news-body p{font-size:13px;color:var(--muted);margin:0}
+    .cta{padding:0 0 100px}.cta-inner{background:linear-gradient(110deg,#172744,#263b5d);border-radius:10px;padding:55px 60px;color:white;display:flex;justify-content:space-between;align-items:center;gap:30px;position:relative;overflow:hidden}.cta-inner:after{content:"B";position:absolute;right:26%;top:-100px;font:300px "Playfair Display";color:#ffffff08}.cta h2{font:700 34px "Playfair Display";margin:0 0 8px}.cta p{color:#c5cedc;margin:0}.cta .btn{position:relative;z-index:1;white-space:nowrap}
+    footer{background:#0b1426;color:white;padding:60px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:55px;padding-bottom:42px}.footer-brand p{max-width:330px;color:#aeb9ca;font-size:13px;margin-top:18px}.footer-col h4{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin:8px 0 18px}.footer-col a,.footer-col p{display:block;color:#b9c3d2;font-size:13px;margin:8px 0}.copyright{border-top:1px solid #ffffff18;padding-top:20px;color:#8491a5;font-size:11px;display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:900px){.links{gap:15px}.about-grid{gap:40px}.program-grid{grid-template-columns:repeat(2,1fr)}.news-grid{grid-template-columns:1fr 1fr}.news-card:first-child{grid-column:span 2}.footer-grid{gap:30px}}
+    @media(max-width:680px){.container{width:min(100% - 32px,520px)}.nav{height:68px}.menu-btn{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#101b32;padding:18px 22px 24px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid var(--line)}.links.open{display:flex}.links a{padding:12px 0;border-bottom:1px solid #ffffff12}.links .nav-cta{margin-top:14px;text-align:center}.hero{min-height:620px;background-position:58% center}.hero-content{padding:80px 0 130px}h1{font-size:47px}.hero p{font-size:14px}.stats-wrap{margin-top:-48px}.stats{grid-template-columns:1fr 1fr;padding:18px 10px;row-gap:20px}.stat:nth-child(2){border-right:0}.stat:nth-child(3),.stat:nth-child(4){padding-top:14px;border-top:1px solid #e9e8e3}.stat strong{font-size:29px}.stat span{font-size:9px}section{padding:72px 0}.about-grid{grid-template-columns:1fr;gap:42px}.about-photo img{height:330px}.photo-tag{right:8px;bottom:15px}.about-copy h2{font-size:35px}.program-grid,.feature-grid,.news-grid{grid-template-columns:1fr}.news-card:first-child{grid-column:auto}.news-card:first-child img,.news-card img{height:200px}.feature-grid{gap:30px}.cta{padding-bottom:72px}.cta-inner{padding:35px 25px;display:block}.cta h2{font-size:29px}.cta .btn{margin-top:22px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-brand{grid-column:span 2}.copyright{display:block;line-height:2}.copyright span{display:block}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#beranda" aria-label="SMK Brawijaya beranda"><span class="crest">B</span><span>SMK BRAWIJAYA<small>EXCELLENCE IN VOCATION</small></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <nav class="links" id="navLinks">
+        <a href="#beranda">Beranda</a><a href="#profil">Profil</a><a href="#program">Program Keahlian</a><a href="#keunggulan">Keunggulan</a><a href="#berita">Berita</a>
+        <a class="nav-cta" href="#kontak">Hubungi Kami ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container"><div class="hero-content">
+        <div class="eyebrow">Masa depan dimulai dari sini</div>
+        <h1>Membangun Generasi<br><span>Siap Mendunia.</span></h1>
+        <p>SMK Brawijaya hadir sebagai ruang tumbuh bagi generasi muda yang terampil, berkarakter, kreatif, dan siap menghadapi tantangan dunia kerja maupun wirausaha.</p>
+        <div class="hero-actions"><a class="btn" href="#profil">Jelajahi Sekolah <span>↗</span></a><a class="btn-outline" href="#program">Lihat Program Keahlian</a></div>
+        <div class="hero-note">Berkarakter · Kompeten · Berdaya Saing</div>
+      </div></div>
+    </section>
+
+    <div class="container stats-wrap"><div class="stats">
+      <div class="stat"><strong>850+</strong><span>Peserta Didik</span></div><div class="stat"><strong>45+</strong><span>Tenaga Pendidik</span></div><div class="stat"><strong>3</strong><span>Program Keahlian</span></div><div class="stat"><strong>92%</strong><span>Lulusan Terserap</span></div>
+    </div></div>
+
+    <section id="profil"><div class="container about-grid">
+      <div class="about-photo"><img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1100&q=85" alt="Gedung pendidikan modern"><div class="photo-tag"><b>Since 1998</b><span>Mendidik dengan dedikasi</span></div></div>
+      <div class="about-copy"><div class="eyebrow">Tentang sekolah</div><h2>Pendidikan vokasi untuk masa depan yang lebih baik.</h2>
+        <p>SMK Brawijaya merupakan sekolah menengah kejuruan yang berkomitmen menghadirkan pendidikan berkualitas melalui pembelajaran berbasis praktik, penguatan karakter, dan kolaborasi dengan dunia usaha serta dunia industri.</p>
+        <p>Kami percaya setiap peserta didik memiliki potensi unik untuk berkembang dan menjadi pribadi yang mandiri serta bermanfaat bagi masyarakat.</p>
+        <ul class="check-list"><li>Kurikulum relevan dengan kebutuhan industri</li><li>Lingkungan belajar aman, nyaman, dan inspiratif</li><li>Pembinaan karakter, kreativitas, dan kewirausahaan</li></ul>
+        <a class="learn" href="#kontak">KENALI SMK BRAWIJAYA ↗</a>
+      </div>
+    </div></section>
+
+    <section class="programs" id="program"><div class="container">
+      <div class="section-head center"><div class="eyebrow">Pilihan masa depan</div><h2>Program Keahlian</h2><p>Temukan bidang yang sesuai dengan minat dan potensi, lalu kembangkan menjadi kompetensi profesional.</p></div>
+      <div class="program-grid">
+        <article class="program-card"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Siswa belajar teknologi komputer"><div class="program-body"><span class="program-number">01 / TEKNOLOGI</span><h3>Rekayasa Perangkat Lunak</h3><p>Mempelajari pemrograman, pengembangan aplikasi, website, basis data, dan solusi digital.</p><a class="learn" href="#kontak">PELAJARI PROGRAM ↗</a></div></article>
+        <article class="program-card"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3ceda9b1?auto=format&fit=crop&w=900&q=80" alt="Praktik teknik di laboratorium"><div class="program-body"><span class="program-number">02 / TEKNIK</span><h3>Teknik Komputer & Jaringan</h3><p>Mengembangkan keterampilan jaringan komputer, perangkat keras, server, dan keamanan jaringan.</p><a class="learn" href="#kontak">PELAJARI PROGRAM ↗</a></div></article>
+        <article class="program-card"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80" alt="Kolaborasi dan kegiatan bisnis" onerror="this.src='https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80'"><div class="program-body"><span class="program-number">03 / BISNIS</span><h3>Bisnis & Manajemen</h3><p>Mempelajari administrasi, layanan pelanggan, pemasaran, dan pengelolaan usaha modern.</p><a class="learn" href="#kontak">PELAJARI PROGRAM ↗</a></div></article>
+      </div>
+    </div></section>
+
+    <section class="feature-band" id="keunggulan"><div class="container">
+      <div class="section-head"><div class="eyebrow">Mengapa memilih kami</div><h2 style="color:white">Belajar lebih bermakna,<br>berkarya lebih percaya diri.</h2><p style="color:#bac4d4">Kami membangun pengalaman belajar yang seimbang antara pengetahuan, keterampilan, dan karakter.</p></div>
+      <div class="feature-grid">
+        <div class="feature"><div class="feature-icon">✧</div><h3>Pembelajaran Praktis</h3><p>Materi dan praktik dirancang agar peserta didik terbiasa menyelesaikan tantangan nyata.</p></div>
+        <div class="feature"><div class="feature-icon">◇</div><h3>Guru Profesional</h3><p>Didampingi pendidik yang berdedikasi untuk mendukung proses belajar dan pengembangan potensi.</p></div>
+        <div class="feature"><div class="feature-icon">◎</div><h3>Siap Kerja & Berwirausaha</h3><p>Penguatan kompetensi, portofolio, dan karakter untuk memasuki dunia kerja atau membangun usaha.</p></div>
+      </div>
+    </div></section>
+
+    <section id="berita"><div class="container">
+      <div class="section-head"><div class="eyebrow">Cerita dan aktivitas</div><h2>Kabar Terbaru Sekolah</h2><p>Informasi kegiatan, prestasi, dan cerita inspiratif dari keluarga besar SMK Brawijaya.</p></div>
+      <div class="news-grid">
+        <article class="news-card"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1000&q=80" alt="Kegiatan siswa di sekolah"><div class="news-body"><span class="date">12 November 2026 · Kegiatan</span><h3>Semangat Kolaborasi dalam Pekan Kreativitas Siswa</h3><p>Peserta didik menampilkan karya dan ide kreatif dalam kegiatan sekolah yang penuh inspirasi.</p></div></article>
+        <article class="news-card"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=80" alt="Siswa bekerja dalam tim"><div class="news-body"><span class="date">28 Oktober 2026 · Pendidikan</span><h3>Belajar Berkolaborasi, Tumbuh Bersama</h3><p>Kegiatan penguatan karakter mendorong siswa menjadi pribadi yang aktif dan peduli.</p></div></article>
+        <article class="news-card"><img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Belajar teknologi"><div class="news-body"><span class="date">10 Oktober 2026 · Prestasi</span><h3>Karya Digital Siswa Tampil Membanggakan</h3><p>Kreativitas dan kemampuan teknologi siswa terus diasah melalui proyek berbasis praktik.</p></div></article>
+      </div>
+    </div></section>
+
+    <div class="container cta" id="kontak"><div class="cta-inner"><div><div class="eyebrow">Mari bergabung</div><h2>Siapkan langkah hebatmu bersama kami.</h2><p>Hubungi sekolah untuk informasi pendaftaran dan program pendidikan.</p></div><a class="btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">Hubungi Admin ↗</a></div></div>
+  </main>
+
+  <footer><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a class="brand" href="#beranda"><span class="crest">B</span><span>SMK BRAWIJAYA<small>EXCELLENCE IN VOCATION</small></span></a><p>Mewujudkan generasi yang berkarakter, kompeten, kreatif, dan siap menghadapi masa depan.</p></div>
+      <div class="footer-col"><h4>Navigasi</h4><a href="#profil">Profil Sekolah</a><a href="#program">Program Keahlian</a><a href="#keunggulan">Keunggulan</a><a href="#berita">Berita Sekolah</a></div>
+      <div class="footer-col"><h4>Informasi</h4><p>Jl. Pendidikan No. 10, Kepung, Kediri, Jawa Timur</p><p>Telepon: (0354) 000000</p><p>Email: info@smkbrawijaya.sch.id</p></div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> SMK Brawijaya. Hak cipta dilindungi.</span><span>Website profil sekolah · Versi demo</span></div>
+  </div></footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+      menuBtn.textContent = isOpen ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
